@@ -2584,6 +2584,12 @@
     },
     "v1ReadSchemaRequest": {
       "type": "object",
+      "properties": {
+        "consistency": {
+          "$ref": "#/definitions/v1Consistency",
+          "description": "If unspecified, defaults to fully_consistent rather than minimize_latency."
+        }
+      },
       "description": "ReadSchemaRequest returns the schema from the database."
     },
     "v1ReadSchemaResponse": {
