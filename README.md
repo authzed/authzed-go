@@ -209,5 +209,5 @@ go test -v -tags=examples -run 'Example_connectToSpiceDB|Example_write|Example_c
 [Protecting Your First App]: https://authzed.com/docs/guides/first-app
 [API Reference]: https://buf.build/authzed/api/docs/main/authzed.api.v1
 [Schema Language Guide]: https://authzed.com/docs/reference/schema-lang
-[Modeling Guides]: https://authzed.com/docs/modeling
+[Modeling Guides]: https://authzed.com/docs/spicedb/modeling/developing-a-schema
 [SpiceDB Documentation]: https://authzed.com/docs
